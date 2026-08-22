@@ -1,0 +1,49 @@
+/*stack sans font*/
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap');
+/*font-family: "Stack Sans Headline", sans-serif;*/
+
+/*header*/
+.btn-inicio {background-color: rgba(94, 9, 9, 0.836);}
+.btn-inicio{font-family:"Stack Sans Headline", sans-serif;
+font-weight: 200;
+font-style: normal;
+font-size: 16px;
+text-decoration: underline; }
+
+
+/*body*/
+/*image body*/
+body {background-image: url(../img/fondo2.jpg);}
+.title {background-color: rgba(127, 255, 212, 0.808);}
+.subtitle {background-color: rgba(127, 255, 212, 0.849);}
+body {color: rgb(0, 0, 0);}
+p {background-color: rgba(127, 236, 255, 0.849);}
+figcaption {color: rgba(247, 247, 247, 0.842);}
+
+
+/*font body*/
+main {font-family:"Stack Sans Headline", sans-serif;
+font-weight: 300;
+font-style: normal;
+font-size: 18px;}
+.title {font-family:"Stack Sans Headline", sans-serif;
+font-weight: 700;
+font-style: normal;
+font-size: 64px; }
+.subtitle{font-family:"Stack Sans Headline", sans-serif;
+font-weight: 300;
+font-style: normal;
+font-size: 40px; }
+.contacto {background-color: rgba(234, 240, 241, 0.308);}
+.contacto{text-decoration: underline;}
+
+
+/*footer*/
+footer {font-family:"Stack Sans Headline", sans-serif;
+font-weight: 500;
+font-style: normal;
+font-size: 15px;
+text-decoration: underline; }
+.copyright {background-color: rgba(94, 9, 9, 0.836) ;}
+
+
